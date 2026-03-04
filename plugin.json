@@ -1,0 +1,77 @@
+{
+  "name": "zeroprompt",
+  "version": "1.0.0",
+  "description": "Zero-prompt engineering. ZeroPrompt makes Claude Code safe, intelligent, and autonomous the moment you install it — no elaborate setup, no back-and-forth.",
+  "author": "Abdullahi Sani Mohammed",
+  "homepage": "https://github.com/abdullahisani/zeroprompt",
+  "license": "MIT",
+  "tags": ["safety", "productivity", "guardrails", "autonomous", "zero-config"],
+  "install": "./install.sh",
+  "uninstall": "./uninstall.sh",
+  "global": {
+    "claude_md": "global/CLAUDE.md"
+  },
+  "skills": [
+    {
+      "name": "web-app",
+      "path": "skills/web-app/SKILL.md"
+    },
+    {
+      "name": "api-backend",
+      "path": "skills/api-backend/SKILL.md"
+    },
+    {
+      "name": "firebase",
+      "path": "skills/firebase/SKILL.md"
+    },
+    {
+      "name": "database-ops",
+      "path": "skills/database-ops/SKILL.md"
+    },
+    {
+      "name": "mobile",
+      "path": "skills/mobile/SKILL.md"
+    },
+    {
+      "name": "unknown-codebase",
+      "path": "skills/unknown-codebase/SKILL.md"
+    }
+  ],
+  "commands": [
+    {
+      "name": "plan",
+      "path": "commands/plan.md"
+    },
+    {
+      "name": "ship",
+      "path": "commands/ship.md"
+    },
+    {
+      "name": "safe-push",
+      "path": "commands/safe-push.md"
+    },
+    {
+      "name": "explain",
+      "path": "commands/explain.md"
+    },
+    {
+      "name": "orient",
+      "path": "commands/orient.md"
+    },
+    {
+      "name": "checkpoint",
+      "path": "commands/checkpoint.md"
+    }
+  ],
+  "hooks": [
+    {
+      "event": "PreToolUse",
+      "path": "hooks/pre-tool-guardrails.sh"
+    },
+    {
+      "event": "PostToolUse",
+      "path": "hooks/post-write-lint.sh"
+    }
+  ],
+  "settings": "settings.json"
+}
